@@ -1,0 +1,7 @@
+faster-whisper
+sounddevice
+numpy
+ollama
+openwakeword
+piper-tts
+ddgs

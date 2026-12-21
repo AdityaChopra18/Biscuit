@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+memory.json
+memory.json.tmp
+notes.txt
+biscuit.log
+voices/
+*.onnx
+*.wav
+.env
+.vscode/
